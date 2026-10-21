@@ -111,6 +111,15 @@ The sandbox classifier does still block some unrelated operations (e.g. reading 
 cookie stores, global package installs). If a specific call is refused, say so and hand that
 one command off — don't generalize it into a blanket handoff rule.
 
+## Recommendations — evidence first, independent review before a build
+
+Hadar (2026-10-22): do not agree with his framing by default. For any funnel, conversion or SEO
+recommendation: state the claim, the evidence for and against it (GA4, GSC, Clarity), and what
+measurement would settle it. Then get a Codex review of the recommendation (`codex` MCP tool,
+a different model, given the numbers rather than the conversation) and report its disagreements
+before proposing a build. "Cannot know from this data" is an acceptable answer; "the data
+agrees" without a number is not.
+
 ## Visual changes — screenshot before reporting "done"
 
 After ANY CSS/theme/layout change, don't report it done from the diff alone — **capture the

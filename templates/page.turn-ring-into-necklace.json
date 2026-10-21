@@ -33,7 +33,7 @@
             "button_link_1": "/pages/contact",
             "button_style_secondary_1": false,
             "button_label_2": "What does it cost?",
-            "button_link_2": "/pages/jewelry-redesign-cost",
+            "button_link_2": "/pages/jewelry-redesign-cost?project=ring-to-pendant",
             "button_style_secondary_2": true
           }
         }
@@ -50,7 +50,7 @@
         ".banner__text em {display: block; margin-top: 0.7em; font-size: 1.1rem; font-style: normal; line-height: 1.5;}"
       ],
       "settings": {
-        "image": "shopify://shop_images/Turn_Your_Ring_Into_a_Necklace_Section_Main_Top_Image.jpg",
+        "image": "shopify://shop_images/Final_Turn_Your_Ring_Into_a_Necklace_Section_Main_Top_Image.jpg",
         "video_background": false,
         "image_overlay_opacity": 0,
         "image_height": "small",
@@ -69,7 +69,7 @@
       "disabled": true,
       "name": "Redesign intro",
       "settings": {
-        "custom_liquid": "<div class=\"page-width page-width--narrow custom-liquid-redesign\" style=\"padding:1rem 0 2rem; text-align:left;\"><p style=\"font-size:1.6rem; line-height:1.7;\">Some rings stop being worn, an engagement ring from a past chapter, an inherited band that doesn't fit, a style that no longer feels like you. Turning a ring into a necklace keeps everything that matters about it while making it something you'll actually wear.</p><h2>Can you turn my ring into a necklace?</h2><p>Yes. Converting a ring into a pendant or necklace is one of my most popular redesigns. I take your stone and gold and reset them into a new pendant designed around you, the sentiment stays, the form changes.</p><h2>What kinds of rings can become necklaces?</h2><p>Almost any, engagement rings, wedding bands, inherited and heirloom rings, cocktail rings, and rings with sentimental stones. If it holds meaning, it can be reimagined.</p><h2>Can you turn my engagement ring or wedding ring into a pendant?</h2><p>Absolutely. Turning an engagement or wedding ring into a necklace is a meaningful way to keep a piece close after a loss, a divorce, or simply when it no longer suits daily wear. <a href=\"/pages/redesign-engagement-ring\">See engagement ring redesign →</a></p><h2>Will you use my own diamond and gold?</h2><p>Yes. I reset your own diamond and gemstones and responsibly refine your gold toward the new pendant, preserving sentiment, lowering cost, and being kinder to the environment. <a href=\"/pages/use-your-own-gems-metal\">How using your own gold works →</a></p><h2>How much does it cost to turn a ring into a necklace?</h2><p>It depends on the new setting and chain, but because your stone and gold are already yours, it's usually far more affordable than buying new. <a href=\"/pages/jewelry-redesign-cost\">See the pricing guide →</a></p><h2>How do I start?</h2><p>Book a free virtual consultation and send me photos of your ring. I'll design a pendant and give you a transparent quote before any work begins. Everything can be done remotely with insured, tracked shipping.</p><p style=\"margin-top:2.5rem;\"><a href=\"/pages/contact\" class=\"button\">Book your free consultation</a></p></div>",
+        "custom_liquid": "<div class=\"page-width page-width--narrow custom-liquid-redesign\" style=\"padding:1rem 0 2rem; text-align:left;\"><p style=\"font-size:1.6rem; line-height:1.7;\">Some rings stop being worn, an engagement ring from a past chapter, an inherited band that doesn't fit, a style that no longer feels like you. Turning a ring into a necklace keeps everything that matters about it while making it something you'll actually wear.</p><h2>Can you turn my ring into a necklace?</h2><p>Yes. Converting a ring into a pendant or necklace is one of my most popular redesigns. I take your stone and gold and reset them into a new pendant designed around you, the sentiment stays, the form changes.</p><h2>What kinds of rings can become necklaces?</h2><p>Almost any, engagement rings, wedding bands, inherited and heirloom rings, cocktail rings, and rings with sentimental stones. If it holds meaning, it can be reimagined.</p><h2>Can you turn my engagement ring or wedding ring into a pendant?</h2><p>Absolutely. Turning an engagement or wedding ring into a necklace is a meaningful way to keep a piece close after a loss, a divorce, or simply when it no longer suits daily wear. <a href=\"/pages/redesign-engagement-ring\">See engagement ring redesign →</a></p><h2>Will you use my own diamond and gold?</h2><p>Yes. I reset your own diamond and gemstones and responsibly refine your gold toward the new pendant, preserving sentiment, lowering cost, and being kinder to the environment. <a href=\"/pages/use-your-own-gems-metal\">How using your own gold works →</a></p><h2>How much does it cost to turn a ring into a necklace?</h2><p>It depends on the new setting and chain, but because your stone and gold are already yours, it's usually far more affordable than buying new. <a href=\"/pages/jewelry-redesign-cost?project=ring-to-pendant\">See the pricing guide →</a></p><h2>How do I start?</h2><p>Book a free virtual consultation and send me photos of your ring. I'll design a pendant and give you a transparent quote before any work begins. Everything can be done remotely with insured, tracked shipping.</p><p style=\"margin-top:2.5rem;\"><a href=\"/pages/contact\" class=\"button\">Book your free consultation</a></p></div>",
         "color_scheme": "",
         "padding_top": 24,
         "padding_bottom": 12
@@ -122,7 +122,7 @@
         "h2 {font-family: \"Nexa\", sans-serif !important; margin-bottom: 0.4rem;}",
         "p,ul {margin-top: 0px;}",
         "h4 {font: 400 2.1rem / 25px \"GoudyOldStyle\" !important; text-transform: none;}",
-        "@media screen and (max-width: 749px) {h4 {font-size:1.9rem!important;line-height:calc(1 + 0.3 / max(1, var(--font-heading-scale)))!important;}}"
+        "@media screen and (max-width: 749px) {h4 {font-size: 1.9rem !important; line-height: calc(1 + 0.3 / max(1, var(--font-heading-scale))) !important; }}"
       ],
       "settings": {
         "padding_top": 28,
@@ -235,10 +235,10 @@
       "type": "custom-liquid",
       "custom_css": [
         "p {font-family: \"GoudyOldStyle\", sans-serif !important; font-size: calc(var(--font-heading-scale) * 1.8rem); line-height: 0.5em;}",
-        "@media screen and (max-width: 749px) {p,p a{font-size:calc(var(--font-heading-scale) * 1.6rem)!important;line-height:2.2rem!important;}}"
+        "@media screen and (max-width: 749px) {p, p a {font-size: calc(var(--font-heading-scale) * 1.6rem) !important; line-height: 2.2rem !important; }}"
       ],
       "settings": {
-        "custom_liquid": "<div class=\"page-width page-width--narrow\"><p><strong>Wondering about pricing?</strong> <a href=\"/pages/jewelry-redesign-cost\">How much does jewelry redesign cost? </a></p><p><strong>Two gentle guides:</strong> <a href=\"/pages/what-to-do-with-wedding-rings-after-your-spouse-dies\">Your rings after your spouse dies</a> &middot; <a href=\"/pages/what-to-do-with-wedding-ring-after-divorce\">Your ring after a divorce</a></p><p ><strong>Serving the Bay Area and beyond:</strong> <a href=\"/pages/jewelry-redesign-san-francisco\">San Francisco</a> &middot; <a href=\"/pages/jewelry-redesign-marin\">Marin</a> &middot; <a href=\"/pages/jewelry-redesign-palo-alto\">Palo Alto &amp; the Peninsula</a></p></div>",
+        "custom_liquid": "<div class=\"page-width page-width--narrow\"><p><strong>Wondering about pricing?</strong> <a href=\"/pages/jewelry-redesign-cost?project=ring-to-pendant\">How much does jewelry redesign cost? </a></p><p><strong>Two gentle guides:</strong> <a href=\"/pages/what-to-do-with-wedding-rings-after-your-spouse-dies\">Your rings after your spouse dies</a> &middot; <a href=\"/pages/what-to-do-with-wedding-ring-after-divorce\">Your ring after a divorce</a></p><p ><strong>Serving the Bay Area and beyond:</strong> <a href=\"/pages/jewelry-redesign-san-francisco\">San Francisco</a> &middot; <a href=\"/pages/jewelry-redesign-marin\">Marin</a> &middot; <a href=\"/pages/jewelry-redesign-palo-alto\">Palo Alto &amp; the Peninsula</a></p></div>",
         "color_scheme": "",
         "padding_top": 28,
         "padding_bottom": 28
