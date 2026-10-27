@@ -145,6 +145,7 @@
           "type": "heading",
           "settings": {
             "heading": "DESIGNING CUSTOM JEWELRY",
+            "heading_tag_h1": false,
             "heading_size": "h1"
           }
         },
@@ -481,6 +482,7 @@
           "type": "heading",
           "settings": {
             "heading": "custom jewelry",
+            "heading_tag_h1": false,
             "heading_size": "h1"
           }
         },
@@ -567,7 +569,7 @@
         "text_QFAAFY": {
           "type": "text",
           "settings": {
-            "text": "<h1>TESTIMONIALS</h1>"
+            "text": "<h2>TESTIMONIALS</h2>"
           }
         },
         "text_zUweRk": {
@@ -582,7 +584,9 @@
         "text_zUweRk"
       ],
       "custom_css": [
-        "h1 {font-family: \"A Gothic\" !important;}"
+        "h1, h2 {font-family: \"A Gothic\" !important;}",
+        ".rte h2 {font-size: calc(var(--font-heading-scale) * 2.4rem);}",
+        "@media screen and (max-width: 749px) {.rte h2 {font-size: calc(var(--font-heading-scale) * 1.3rem);}}"
       ],
       "settings": {
         "desktop_content_position": "center",
@@ -837,7 +841,11 @@
         "header_text_color": "#ffffff",
         "padding_top": 36,
         "padding_bottom": 36,
-        "mobile_content_alignment": "left"
+        "mobile_content_alignment": "left",
+        "form_provider": "bloom_api",
+        "bloom_form_url": "",
+        "bloom_questionnaire_id": "kj49qxnw1dl12",
+        "bloom_height": 1200
       }
     },
     "featured_collection_yB6zFN": {
