@@ -378,6 +378,35 @@
             }
           }
 
+          /*
+            Where photos are hosted. Must match the deployed Worker in
+            ShopifyImageUpload/ (see its README). Photos are stripped of EXIF there,
+            so nobody's GPS coordinates travel with the picture of their ring.
+          */
+          const UPLOAD_ENDPOINT = 'https://photos.lorinczi.workers.dev/upload';
+
+          function showUploadError(reason) {
+            if (!preview) return;
+            const text = reason === 'unsupported_heic'
+              ? "Your phone saved these in a format I can't take here. Please email them to stacey@lorinczi.com and your message will still reach me."
+              : "I couldn't attach your photos, please send them to stacey@lorinczi.com and your message will still reach me.";
+            let note = preview.querySelector('.lz-upload-error');
+            if (!note) {
+              note = document.createElement('p');
+              note.className = 'lz-upload-error';
+              note.style.cssText = 'margin:8px 0 0;font-size:1.3rem;';
+              preview.appendChild(note);
+            }
+            note.textContent = text;
+          }
+
+          /*
+            One request per photo, sent in parallel.
+
+            The previous version base64'd every photo into a single JSON body, which
+            inflated each file by a third and meant one oversized picture failed the
+            whole batch. Promise.allSettled keeps the good photos when one fails.
+          */
           async function uploadFiles(files) {
             uploading++;
             syncButton();
@@ -386,46 +415,46 @@
               const formId = `${email.trim()}-${new Date().toISOString()}`;
               if (formIdField && !formIdField.value) formIdField.value = formId;
 
-              const base64s = await Promise.all(files.map(f => new Promise((res, rej) => {
-                const r = new FileReader();
-                r.onload = () => res(r.result);
-                r.onerror = rej;
-                r.readAsDataURL(f);
-              })));
+              const results = await Promise.allSettled(files.map(async (file) => {
+                const body = new FormData();
+                body.append('file', file);
+                body.append('form_id', formIdField ? formIdField.value : formId);
 
-              const resp = await fetch('https://app.ezquotepro.com/api:1KsPryE0/uploadImages', {
-                method: 'POST',
-                headers: { 'Content-Type': 'application/json' },
-                body: JSON.stringify({ form_id: formIdField ? formIdField.value : formId, images: base64s })
-              });
-              if (!resp.ok) throw new Error('upload HTTP ' + resp.status);
+                const resp = await fetch(UPLOAD_ENDPOINT, { method: 'POST', body: body });
+                if (!resp.ok) {
+                  let reason = 'upload HTTP ' + resp.status;
+                  try {
+                    const err = await resp.json();
+                    if (err && err.error) reason = err.error;
+                  } catch (e) { /* a non-JSON error body tells us nothing extra */ }
+                  throw new Error(reason);
+                }
+                return resp.json();
+              }));
 
-              const returned = await resp.json();
-              if (Array.isArray(returned)) {
-                returned.forEach((item, i) => {
-                  const url = item.image && item.image.url;
-                  if (!url) return;
+              let firstFailure = null;
+              results.forEach(r => {
+                if (r.status === 'fulfilled' && r.value && r.value.url) {
+                  // Sizes and types come back from the Worker, which knows the
+                  // post-stripping values; the browser's are the pre-upload ones.
                   uploaded.push({
-                    url,
-                    title: files[i] ? files[i].name : 'photo',
-                    mimeType: files[i] ? files[i].type : 'image/jpeg',
-                    size: files[i] ? files[i].size : 0
+                    url: r.value.url,
+                    title: r.value.title || 'photo',
+                    mimeType: r.value.mimeType || 'image/jpeg',
+                    size: r.value.size || 0
                   });
-                });
-                if (hiddenLinks) hiddenLinks.value = uploaded.map(u => u.url).join('\n');
-                if (window.lzBloomSetPhotos) window.lzBloomSetPhotos(uploaded);
-              }
-            } catch (err) {
-              // The photos are lost but the enquiry is not — the message still
-              // sends, and previously this failed silently. Say so instead.
-              if (window.console && console.warn) console.warn('[upload]', err);
-              if (preview && !preview.querySelector('.lz-upload-error')) {
-                const note = document.createElement('p');
-                note.className = 'lz-upload-error';
-                note.style.cssText = 'margin:8px 0 0;font-size:1.3rem;';
-                note.textContent = "I couldn't attach your photos, please send them to stacey@lorinczi.com and your message will still reach me.";
-                preview.appendChild(note);
-              }
+                } else {
+                  if (window.console && console.warn) console.warn('[upload]', r.reason);
+                  if (!firstFailure) firstFailure = r.reason && r.reason.message;
+                }
+              });
+
+              if (hiddenLinks) hiddenLinks.value = uploaded.map(u => u.url).join('\n');
+              if (window.lzBloomSetPhotos) window.lzBloomSetPhotos(uploaded);
+
+              // The photos may be lost but the enquiry is not — the message still
+              // sends, and this used to fail silently. Say so instead.
+              if (firstFailure) showUploadError(firstFailure);
             } finally {
               uploading--;
               syncButton();

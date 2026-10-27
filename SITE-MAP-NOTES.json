@@ -1,0 +1,203 @@
+{
+  "/": {
+    "owns": "brand (lorinczi, stacey lorinczi); custom jewelry + redesign in San Francisco (H1)",
+    "note": "Sends visitors shopping; redesign portal is the conversion path (HOMEPAGE-FUNNEL-AUDIT.md)"
+  },
+  "/pages/jewelry-redesign": {
+    "owns": "jewelry redesign, redesign jewelry, jewelry restyling (head terms, authority ceiling at 45-52)",
+    "group": "service",
+    "note": "Hub. No more on-page work for head terms; only links move them"
+  },
+  "/pages/heirloom-jewelry-redesign": {
+    "owns": "heirloom jewelry redesign, heirloom ring redesign, inherited / grandmother's / mother's jewelry",
+    "group": "service",
+    "note": "Rebuilt 22 Oct 2026: case-study grid (3 heirloom posts), WHERE DO I TAKE / NOT NEAR YOU sections, FAQ 6 Qs, new description. Judge at 6 weeks (early Dec): impressions on inherited/grandmother/near-me phrasings, clicks, position vs 60-66 baseline. Technical check 22 Oct was clean (indexed, canonical, crawled 13 Oct)."
+  },
+  "/pages/turn-ring-into-necklace": {
+    "owns": "turn/convert ring into necklace or pendant, every phrasing; diamond ring into necklace",
+    "group": "service",
+    "note": "Best organic asset, 55% of clicks. Never build a second ring-to-pendant or diamond-into-necklace page; extend this one. Low-ticket job ($150-600), route to higher-value redesign FROZEN 22 Oct 2026 (Hadar): 55% of organic clicks; no edits to body/title/template/schema without explicit yes. Snapshot: content-drafts/snapshots/*turn-ring-into-necklace*2026-10-22*."
+  },
+  "/pages/jewelry-redesign-cost": {
+    "owns": "how much does it cost to redesign a ring / jewelry, redesign cost, repurpose cost",
+    "group": "service",
+    "note": "Canonical voice exemplar body. Estimator + on-page form (CONVERSION-PLAN §4a). /blogs/journey-1/jewelry-redesign-cost 301s here"
+  },
+  "/pages/jewelry-redesign-cost-in-san-francisco": {
+    "owns": "(none, duplicate of the cost page)",
+    "group": "service",
+    "note": "Live, indexable, 0 impressions in 90d. Redirect to /pages/jewelry-redesign-cost"
+  },
+  "/pages/ring-resizing-cost": {
+    "owns": "ring resizing cost, how much does it cost to resize a ring (low intent, cheap job)",
+    "group": "service",
+    "note": "Largest impression theme on the site, ~0 clicks. Excluded from the traffic forecast; no more content here"
+  },
+  "/pages/ring-sizing": {
+    "owns": "ring size guide (how to measure)",
+    "note": "Utility size guide, different intent from resizing cost"
+  },
+  "/pages/reset-diamond-ring": {
+    "owns": "reset a diamond ring, diamond resetting, reset / engagement ring reset (390/mo each), which cuts can be reset, new setting for diamond ring",
+    "group": "service",
+    "note": "Rebuilt 22 Oct 2026 (W3 done ahead of 5 Dec): engagement-ring reset section with the three case posts, cuts section, FAQ 6 Qs enabled. Season Jan-May. Judge mid-Dec and end-Jan: impressions for 'reset engagement ring' phrasings (3 in 90d baseline), 'diamond resetting' position vs 41, clicks vs 1."
+  },
+  "/pages/redesign-engagement-ring": {
+    "owns": "redesign engagement ring, engagement ring redesign (210/mo), reset vs redesign",
+    "group": "service",
+    "note": "Expanded 22 Oct 2026 from 290 to ~750 words with the three engagement case posts, FAQ 6 Qs enabled. Judge end-Jan: position vs 35-38, clicks vs 0; 'redesign wedding ring' should move to remake-wedding-band."
+  },
+  "/pages/remake-wedding-band": {
+    "owns": "what to do with old wedding rings (210/mo); repurpose wedding ring (320); redesign / remake / upgrade wedding ring (320); melt down wedding ring",
+    "group": "service",
+    "note": "Rebuilt 22 Oct 2026 as the owner of 'what to do with old wedding rings' (W4 done, ahead of 10 Nov). Judge at 6 weeks: impressions for the generic query, 'repurpose wedding ring', position vs 15.7 baseline; check the engagement page stops receiving 'redesign wedding ring'."
+  },
+  "/pages/what-to-do-with-wedding-ring-after-divorce": {
+    "owns": "divorce ring, what to do with wedding ring after divorce, redesign ring after divorce",
+    "group": "service",
+    "note": "ICP-COMMUNICATION-PLAYBOOK.md binding on register"
+  },
+  "/pages/what-to-do-with-wedding-rings-after-your-spouse-dies": {
+    "owns": "wedding rings after spouse dies / death, repurpose wedding ring after death, widow ring",
+    "group": "service",
+    "note": "ICP-COMMUNICATION-PLAYBOOK.md binding on register. Impressions thinned Aug to Oct while position improved"
+  },
+  "/pages/jewelry-redesign-san-francisco": {
+    "owns": "jewelry redesign san francisco, custom jewelry san francisco, near me / local",
+    "group": "service",
+    "note": "Reworked 22 Oct 2026: title now leads with custom jewelry (600 imp cluster), Bay Area section, heirloom-near-me section linking the heirloom guide. Keeps heirloom-near-me (local query). Judge at 6 weeks: clicks on local cluster vs 4 in 90d baseline; position of 'custom jewelry san francisco' vs 34."
+  },
+  "/pages/jewelry-redesign-marin": {
+    "owns": "jewelry redesign marin county",
+    "group": "service",
+    "note": ""
+  },
+  "/pages/jewelry-redesign-palo-alto": {
+    "owns": "jewelry redesign palo alto / peninsula",
+    "group": "service",
+    "note": ""
+  },
+  "/pages/before-after": {
+    "owns": "before and after jewelry transformations (gallery)",
+    "group": "service",
+    "note": "Retitled 20 Aug to stop competing with the hub for 'jewelry redesign'; it did (1 impression now)"
+  },
+  "/pages/use-your-own-gems-metal": {
+    "owns": "use your own gems / gold; retargeted Aug 2026 at 'repurpose old jewelry' but the blog post owns that",
+    "group": "service",
+    "note": "30 impressions, 0 clicks in 90d. Leave /blogs/journey-1/what-to-do-with-old-jewelry as owner of the repurpose intent"
+  },
+  "/pages/gold-allergy-rings": {
+    "owns": "allergic to gold, gold allergy rings",
+    "group": "service",
+    "note": "Informational, position ~30-75, not a relevant-audience page"
+  },
+  "/pages/contact": {
+    "owns": "contact / send photos (lead form)",
+    "note": "Lead form; generate_lead fires here and on the cost page"
+  },
+  "/pages/ask-a-question": {
+    "owns": "second contact form",
+    "note": ""
+  },
+  "/pages/thank-you": {
+    "owns": "post-submission confirmation",
+    "note": "noindex by design"
+  },
+  "/pages/custom-design-journey": {
+    "owns": "custom design process",
+    "note": ""
+  },
+  "/pages/where-to-start": {
+    "owns": "onboarding / where to start",
+    "note": ""
+  },
+  "/pages/diamond-design-guide": {
+    "owns": "diamond and design guide",
+    "note": ""
+  },
+  "/pages/journal": {
+    "owns": "blog index alias",
+    "note": ""
+  },
+  "/pages/press": {
+    "owns": "press",
+    "note": ""
+  },
+  "/pages/about-me": {
+    "owns": "about Stacey",
+    "note": ""
+  },
+  "/pages/faq": {
+    "owns": "FAQ",
+    "note": "1-second bot landings inflate GA4 here"
+  },
+  "/blogs/journey-1/what-to-do-with-old-jewelry": {
+    "owns": "what to do with old or inherited jewelry, repurpose old jewelry (ideas list)",
+    "note": "Owner of the repurpose intent at ~9.8"
+  },
+  "/blogs/journey-1/how-to-repurpose-old-jewelry": {
+    "owns": "how to repurpose old jewelry (how-to)",
+    "note": "Overlaps the ideas post; check for cannibalisation if either moves"
+  },
+  "/blogs/journey-1/jewelry-redesign-before-and-after": {
+    "owns": "jewelry redesign before and after (article)",
+    "note": ""
+  },
+  "/blogs/journey-1/resetting-a-diamond": {
+    "owns": "resetting a diamond, what you need to know",
+    "note": "Supports /pages/reset-diamond-ring"
+  },
+  "/blogs/before-after/heirloom-redesign-mothers-diamonds-statement-ring": {
+    "owns": "case study: mother's diamonds into a statement ring",
+    "note": "Proof for the heirloom page; linked from 4-6 pages via the before/after grids yet 0-5 impressions in 90d; the gap is query targeting (titles are case stories, not the questions people search), not links"
+  },
+  "/blogs/before-after/heirloom-redesign-inherited-charms-custom-necklace": {
+    "owns": "case study: inherited charms into a necklace",
+    "note": "Proof for the heirloom page; linked from 4-6 pages via the before/after grids yet 0-5 impressions in 90d; the gap is query targeting (titles are case stories, not the questions people search), not links"
+  },
+  "/blogs/before-after/heirloom-jewelry-redesign-art-deco-pendant": {
+    "owns": "case study: Art Deco pendant into a diamond necklace",
+    "note": "Proof for the heirloom page; linked from 4-6 pages via the before/after grids yet 0-5 impressions in 90d; the gap is query targeting (titles are case stories, not the questions people search), not links"
+  },
+  "/blogs/before-after/engagement-ring-redesign-custom-stacking-rings": {
+    "owns": "case study: engagement ring into stacking rings",
+    "note": "Proof for redesign-engagement-ring"
+  },
+  "/blogs/before-after/engagement-ring-redesign-bezel-set-stacking-rings": {
+    "owns": "case study: two diamonds, two stackers",
+    "note": "Proof for redesign-engagement-ring"
+  },
+  "/blogs/before-after/reset-a-diamond-ring-recreating-an-antique-setting-around-the-original-stone": {
+    "owns": "case study: antique setting recreated",
+    "note": "Proof for reset-diamond-ring"
+  },
+  "/collections/wedding-rings": {
+    "owns": "custom wedding bands (45-49, authority ceiling)",
+    "note": ""
+  },
+  "/collections/custom-gallery": {
+    "owns": "portfolio gallery ($0 products)",
+    "note": ""
+  },
+  "intent:what to do with old brooches": {
+    "owns": "",
+    "note": "140/mo, competition index 1. No page, zero impressions. The one NEW page in the TRAFFIC-PLAN §8 pilot"
+  },
+  "intent:what to do with old wedding rings": {
+    "owns": "/pages/remake-wedding-band (since 22 Oct 2026)",
+    "note": "210/mo. Owner set; do not build a separate page"
+  },
+  "intent:single earring into pendant / necklace into bracelet": {
+    "owns": "",
+    "note": "Postponed unless GSC shows demand (TRAFFIC-PLAN W3)"
+  },
+  "intent:pearl restringing": {
+    "owns": "",
+    "note": "Off-limits: Stacey does not restring pearls (memory: no-pearl-restringing)"
+  },
+  "intent:resizing": {
+    "owns": "/pages/ring-resizing-cost",
+    "note": "Low intent, excluded from forecasts"
+  }
+}

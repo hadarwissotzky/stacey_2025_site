@@ -111,6 +111,16 @@ The sandbox classifier does still block some unrelated operations (e.g. reading 
 cookie stores, global package installs). If a specific call is refused, say so and hand that
 one command off — don't generalize it into a blanket handoff rule.
 
+## Site inventory — read SITE-MAP.md before proposing or building any page
+
+`SITE-MAP.md` is the live map of every page, post, collection and product with the intent each one owns,
+90-day Search Console and GA4 numbers, inbound links and flags. Hand-written ownership decisions are in
+`SITE-MAP-NOTES.json` (keyed by path; `intent:<name>` for intents with no page yet). Before suggesting a new
+page, a retarget or a keyword to chase, read the map, name the current owner, and prefer extending it (Hadar,
+2026-10-22, after three of four proposed pages duplicated live ones). Record decisions in the notes file and
+regenerate with `node seo-automation/site-map.mjs` (needs `~/.lorinczi-google-key.json`); regenerate with every
+organic report.
+
 ## Recommendations — evidence first, independent review before a build
 
 Hadar (2026-10-22): do not agree with his framing by default. For any funnel, conversion or SEO

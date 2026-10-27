@@ -80,11 +80,28 @@
         "h2 {font-family: \"Nexa\", sans-serif !important; margin-bottom: 0.4rem;}",
         "p,ul {margin-top: 0px;}",
         "h4 {font: 400 2.1rem / 25px \"GoudyOldStyle\" !important; text-transform: none;}",
-        "@media screen and (max-width: 749px) {{width: 90%;} h4 {font-size:1.9rem!important;line-height:calc(1 + 0.3 / max(1, var(--font-heading-scale)))!important;}}"
+        "@media screen and (max-width: 749px) {{width: 90%; } h4 {font-size: 1.9rem !important; line-height: calc(1 + 0.3 / max(1, var(--font-heading-scale))) !important; }}"
       ],
       "settings": {
         "padding_top": 28,
         "padding_bottom": 28
+      }
+    },
+    "heirloom_cases": {
+      "type": "custom-liquid",
+      "custom_css": [
+        ".heirloom-cases__heading {font: 400 21px/30px Nexa, sans-serif !important; text-transform: uppercase; text-align: center; margin: 0 0 2.4rem;}",
+        ".heirloom-cases__more {text-align: center; margin: 2.4rem 0 0; font: 1.6rem GoudyOldStyle, sans-serif !important;}",
+        ".heirloom-cases__more a {color: #919191;}",
+        ".heirloom-cases .blog__posts {grid-template-columns: repeat(3, 1fr);}",
+        "@media (max-width: 749px) {.heirloom-cases__heading {font-size: 20px !important; text-align: left; }}"
+      ],
+      "name": "Heirloom case studies",
+      "settings": {
+        "custom_liquid": "{{ 'component-card.css' | asset_url | stylesheet_tag }}\n{{ 'component-article-card.css' | asset_url | stylesheet_tag }}\n{{ 'section-featured-blog.css' | asset_url | stylesheet_tag }}\n{{ 'lorinczi-journal.css' | asset_url | stylesheet_tag }}\n<div class=\"page-width heirloom-cases\">\n  <h2 class=\"heirloom-cases__heading\">Heirloom redesigns, before and after</h2>\n  <ul class=\"blog__posts articles-wrapper contains-card contains-card--article grid grid--peek grid--2-col-tablet grid--3-col-desktop\" role=\"list\">\n    {%- assign handles = \"before-after/heirloom-redesign-mothers-diamonds-statement-ring,before-after/heirloom-redesign-inherited-charms-custom-necklace,before-after/heirloom-jewelry-redesign-art-deco-pendant\" | split: \",\" -%}\n    {%- for h in handles -%}\n      {%- assign a = articles[h] -%}\n      {%- if a and a != empty -%}\n        <li class=\"blog__post grid__item article\">\n          {% render 'article-card', article: a, media_aspect_ratio: 1.0, show_image: true, show_date: false, show_author: false %}\n        </li>\n      {%- endif -%}\n    {%- endfor -%}\n  </ul>\n  <p class=\"heirloom-cases__more\"><a href=\"/pages/before-after\">See every before and after →</a></p>\n</div>",
+        "color_scheme": "",
+        "padding_top": 36,
+        "padding_bottom": 36
       }
     },
     "image_with_text_qBVeG9": {
@@ -148,7 +165,7 @@
         "p {font-family: \"GoudyOldStyle\", sans-serif !important; font-size: calc(var(--font-heading-scale) * 1.8rem); line-height: 2.2rem;}",
         "p a {color: #919191; font-family: \"GoudyOldStyle\", sans-serif !important; font-size: calc(var(--font-heading-scale) * 1.8rem);}",
         "p a:hover {color: #000 !important;}",
-        "@media(max-width:749px){p,p a{font-size:calc(var(--font-heading-scale) * 1.6rem)!important;line-height:2.2rem;}}"
+        "@media (max-width: 749px) {p, p a {font-size: calc(var(--font-heading-scale) * 1.6rem) !important; line-height: 2.2rem; }}"
       ],
       "settings": {
         "custom_liquid": "<div class=\"page-width page-width--narrow\"><p><strong>Wondering about pricing?</strong> <a href=\"/pages/jewelry-redesign-cost\">How much does jewelry redesign cost? </a></p><p><strong>Give an heirloom a new life:</strong> <a href=\"/pages/turn-ring-into-necklace\">Turn a ring into a necklace</a> &middot; <a href=\"/pages/remake-wedding-band\">Remake a wedding band</a></p><p><strong>Holding your partner's rings?</strong> <a href=\"/pages/what-to-do-with-wedding-rings-after-your-spouse-dies\">What to do with wedding rings after your spouse dies</a></p><p ><strong>Serving the Bay Area and beyond:</strong> <a href=\"/pages/jewelry-redesign-marin\">Marin</a> &middot; <a href=\"/pages/jewelry-redesign-san-francisco\">San Francisco</a> &middot;<a href=\"/pages/jewelry-redesign-palo-alto\">Palo Alto &amp; the Peninsula</a></p></div>",
@@ -171,7 +188,7 @@
       "type": "custom-liquid",
       "name": "Redesign FAQ schema",
       "settings": {
-        "custom_liquid": "<script type=\"application/ld+json\">{\"@context\": \"https://schema.org\", \"@type\": \"FAQPage\", \"mainEntity\": [{\"@type\": \"Question\", \"name\": \"What can inherited jewelry become?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"A grandmother's or mother's ring can be reset into a ring that fits your style, or turned into a necklace you'll wear daily. Stones from a brooch or earrings you'd never wear become studs, a pendant, or accents in a new design. A collection of inherited charms and odds and ends can be reimagined as one custom necklace. And where one estate is shared between several heirs, a diamond can become a pendant for a daughter while the band becomes rings for two sons.\"}}, {\"@type\": \"Question\", \"name\": \"Can I redesign my grandmother's ring?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Yes, and please don't worry that it's somehow disrespectful. In my experience it's the drawer that ends a story, not the redesign. Jewelry is meant to be worn; she wore hers. When her diamond is on your finger in a setting that's unmistakably you, people ask about it, and you get to tell them about her.\"}}, {\"@type\": \"Question\", \"name\": \"How does heirloom redesign work?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Send me a few clear photos of the pieces you've inherited, along with any inspiration images. From there we'll design together, working through style, stones, metals, shape, and scale until we arrive at something that feels exactly right. Everything can be done remotely with insured, tracked shipping, and every piece is handled in my studio by exactly one person: me. There's no cost to begin the conversation.\"}}, {\"@type\": \"Question\", \"name\": \"What does heirloom redesign cost?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Usually much less than people expect, because the most valuable parts, the stones and the gold, are already yours. It helps to have a comfortable ballpark budget in mind; I work backward from it. If there's old gold in the mix, even broken chains or single earrings, I refine it and apply the full value toward your new piece.\"}}]}</script>",
+        "custom_liquid": "<script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"FAQPage\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"What can inherited jewelry become?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"A grandmother's or mother's ring can be reset into a ring that fits your style, or turned into a necklace you'll wear daily. Stones from a brooch or earrings you'd never wear become studs, a pendant, or accents in a new design. A collection of inherited charms and odds and ends can be reimagined as one custom necklace. And where one estate is shared between several heirs, a diamond can become a pendant for a daughter while the band becomes rings for two sons.\"}},{\"@type\":\"Question\",\"name\":\"Can I redesign my grandmother's ring?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes, and please don't worry that it's somehow disrespectful. In my experience it's the drawer that ends a story, not the redesign. Jewelry is meant to be worn; she wore hers. When her diamond is on your finger in a setting that's unmistakably you, people ask about it, and you get to tell them about her.\"}},{\"@type\":\"Question\",\"name\":\"How does heirloom redesign work?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Send me a few clear photos of the pieces you've inherited, along with any inspiration images. From there we'll design together, working through style, stones, metals, shape, and scale until we arrive at something that feels exactly right. Everything can be done remotely with insured, tracked shipping, and every piece is handled in my studio by exactly one person: me. There's no cost to begin the conversation.\"}},{\"@type\":\"Question\",\"name\":\"What does heirloom redesign cost?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Usually much less than people expect, because the most valuable parts, the stones and the gold, are already yours. It helps to have a comfortable ballpark budget in mind; I work backward from it. If there's old gold in the mix, even broken chains or single earrings, I refine it and apply the full value toward your new piece.\"}},{\"@type\":\"Question\",\"name\":\"Where do I take inherited jewelry to be redesigned?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Not to a counter. A chain store will usually offer to buy the gold, or sell you a new setting from a catalog and drop your stone into it. Inherited jewelry deserves a designer who is also the maker, so the person who hears the story about your grandmother is the person holding her stones. I work one client at a time, in my own studio, from the first sketch to the finished piece.\"}},{\"@type\":\"Question\",\"name\":\"Can you redesign my heirloom jewelry if I'm not near San Francisco?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. Most of the people I work with are nowhere near San Francisco. We talk by video, you send the pieces by insured, tracked post, I photograph and document everything the day it arrives, and the finished piece goes back the same way. If you are in the Bay Area, you are welcome to visit by appointment.\"}}]}</script>",
         "color_scheme": "",
         "padding_top": 0,
         "padding_bottom": 0
@@ -220,7 +237,11 @@
         "header_text_color": "#000000",
         "padding_top": 36,
         "padding_bottom": 36,
-        "mobile_content_alignment": "left"
+        "mobile_content_alignment": "left",
+        "form_provider": "bloom_api",
+        "bloom_form_url": "",
+        "bloom_questionnaire_id": "kj49qxnw1dl12",
+        "bloom_height": 1200
       }
     }
   },
@@ -228,6 +249,7 @@
     "image_banner_FiNPq6",
     "redesign_intro",
     "main",
+    "heirloom_cases",
     "image_with_text_qBVeG9",
     "custom_liquid_BnDN6x",
     "custom_liquid_U4fpLV",

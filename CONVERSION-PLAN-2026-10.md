@@ -93,10 +93,46 @@ Voice rules apply to every line of new copy: first person, no em-dashes, the cos
 - **Leading indicators, weekly:** estimator-to-enquiry clicks, contact-page arrive-to-start, CTA click rate on ring-to-necklace, and `begin_checkout` on the consultation product going to zero.
 - **Sequencing:** one page per week, dated in `seo-changelog.md`, so each change has its own before/after. Items 1 and 2 ship first, in that order.
 
+### 7 revised (22 Oct 2026): the baseline is Bloom, not GA4
+
+Hadar: enquiries run at 14 to 22 a month since the stream started around late August; GA4 is a floor because Bloom also holds scheduler bookings and plain emails to lorinczi.com, added by hand, and the GA4/Bloom gaps in September were website glitches, not tests. Recalculated from 22 Aug:
+
+| Window | Human sessions /30d | Enquiries /30d | Rate on human sessions |
+|---|---|---|---|
+| 1 Jun to 21 Aug | 255 | ~4 (GA4 only) | 1.4% |
+| 22 Aug to 21 Oct | 388 | ~12 to 15 | 3 to 4% |
+| 22 Sep to 21 Oct | 386 | 19 (Bloom) | ~5% |
+
+Weekly human sessions since September are flat (79 to 104). All the growth came from the rate, so the 3% target in §7 is already met. The target in Hadar's unit:
+
+- Paid web clients = human sessions x enquiry rate x close rate. Today: 386 x 5% x 34% = ~6.5 a month, ~75 a year pace.
+- 200 to 300 paid clients a year = 17 to 25 a month = 49 to 74 enquiries a month at 34% close (2.6 to 3.9x today). The close rate rests on 10 of 30 leads (true range roughly 20 to 50%), so the enquiries needed could be 33 to 130 a month; it becomes readable at around 100 leads.
+- Sessions needed at 5%: 1,000 to 1,500 human sessions a month, 2.6 to 3.9x today. Each point of enquiry rate cuts that multiple, so the page-a-week conversion work continues, but traffic is the lever that decides the target.
+- Judge going forward: Bloom enquiries per month, tagged by path (form, scheduler, email), over GA4 human sessions. Not `generate_lead`.
+
+## 7a. What the website leads are worth (Wave x Bloom, 22 Oct 2026)
+
+Source: Wave invoices dated 2026 (33 invoices, 30 clients, $85.6K billed; Hadar: only 2026 is accurate, and paid/overdue status is not maintained, so totals are used, not payments) matched by name to Bloom's lead list (30 leads listed, 10 marked Won). Names stay in `.context/` (gitignored); this section is aggregates only.
+
+| | Website leads (Bloom, Won) | Clients not in Bloom |
+|---|---|---|
+| Clients invoiced in 2026 | 10 | 20 |
+| Billed | $15.0K (18%) | $70.6K (82%) |
+| Mean per client | $1,500 | $3,530 |
+| Median per client | $1,485 | $1,284 |
+| Clients over $4K | 0 | 7 (= $59.4K) |
+
+- Every Won lead in Bloom has a 2026 invoice; no Active or Paused lead has one. Bloom's Won flag and Wave agree.
+- Lead path in Bloom: 19 came through the contact form (6 Won, 32%), 11 through the scheduler ("Consultation" tag; 4 Won, 36%). Same close rate either way, so the booking path is not better than the photo ask, just a second door.
+- Website leads are the smaller jobs: $85 to $3,700, none above $4K. The seven clients above $4K (two above $10K) are word of mouth and returning clients (Hadar, 22 Oct), not the website.
+- Bloom's "Created" dates are unreliable for timing: several July and August clients show as created 20 days ago (entered in bulk), so lead-to-invoice lag cannot be read from Bloom.
+
+What follows for the plan: a website enquiry is worth about $1,500 x 34% = **$500 in billings**, before materials and bench time. That is the ceiling on what a lead may cost; at the paid-search back-of-envelope ($100 a lead) the margin question is still open but the order of magnitude works. The 200-300 clients target at the website's current mix would be $300-450K a year; at the non-web mix it would be two to three times that. Which mix the new traffic brings is the thing to measure first.
+
 ## 8. Open items and access
 
 - Shopify orders for the free-consultation product (to see who the 5 bookers were and whether Stacey replied): the Shopify MCP needs re-auth (`/mcp`), or `SHOPIFY_CLIENT_SECRET` in the environment.
-- Bloom: monthly count of bookings made through the widget. Only Stacey can see this.
-- Stacey's reply time to enquiries and what she sends first. A lead answered in three days is half a lead; this is outside the site but inside the goal.
+- Bloom (answered 22 Oct): 32 leads in total since launch, 11 became paying clients (34%). Stacey replies within 10 to 90 minutes. Lead handling is not a leak; every extra enquiry is worth about a third of a commission. Bloom's count is the ground truth for leads; GA4 misses the scheduler bookings and the $0 checkouts.
+- No holiday-season history exists (the site is new), so the holiday assumptions in SITE-PERFORMANCE-2026-10.md are industry patterns, not this site's data.
 - GA4 custom dimensions (§5.4): Hadar in the GA4 UI, or enable the Admin API.
 - Screenshots at phone and desktop widths for the visual audit of each ask: the headless Chromium download for the browse tool stalled in the sandbox (1.5 MB after ten minutes). `npx playwright install chromium-headless-shell` from a normal terminal fixes it.

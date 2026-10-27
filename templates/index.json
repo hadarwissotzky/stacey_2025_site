@@ -74,7 +74,7 @@
         "template--21717722104091__20029078-d2df-4c46-b126-e7d5ff72f316-heading-1": {
           "type": "heading",
           "settings": {
-            "heading": "RE-USE YOUR OWN GEMS\u00a0&\u00a0JEWELRY",
+            "heading": "RE-USE YOUR OWN GEMS & JEWELRY",
             "heading_size": "h2"
           }
         },
@@ -125,7 +125,7 @@
         "text_rp": {
           "type": "text",
           "settings": {
-            "text": "<p>Have an heirloom or jewelry you no longer wear? I redesign your old pieces and reset your stones into something you\u2019ll treasure, using your own gems and gold.</p>",
+            "text": "<p>Have an heirloom or jewelry you no longer wear? I redesign your old pieces and reset your stones into something you’ll treasure, using your own gems and gold.</p>",
             "text_style": "body"
           }
         },
@@ -177,7 +177,7 @@
         "text_zMTPYD": {
           "type": "text",
           "settings": {
-            "text": "<h2>Let me tell your story in metal.</h2><p>Have an heirloom or jewelry you no longer wear? I redesign your old pieces and reset your stones into something you\u2019ll treasure, using your own gems and gold.</p>",
+            "text": "<h2>Let me tell your story in metal.</h2><p>Have an heirloom or jewelry you no longer wear? I redesign your old pieces and reset your stones into something you’ll treasure, using your own gems and gold.</p>",
             "text_style": "body"
           }
         },
@@ -246,10 +246,10 @@
           "type": "column",
           "settings": {
             "image": "shopify://shop_images/TRULY_Truly_Final_Index_Portal_Center.jpg",
-            "title": "SHOP",
+            "title": "SHOP READY TO SHIP",
             "text": "",
             "link_label": "",
-            "link": "shopify://collections"
+            "link": "shopify://collections/ready-to-ship"
           }
         },
         "template--21717722104091__f41a3fd7-37b6-4c9f-88f4-f137330d43e8-column-3": {
@@ -507,7 +507,7 @@
           "type": "heading",
           "disabled": true,
           "settings": {
-            "heading": "DISCOVER\u00a0MORE",
+            "heading": "DISCOVER MORE",
             "heading_size": "h2"
           }
         },

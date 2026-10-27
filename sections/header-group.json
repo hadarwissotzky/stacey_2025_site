@@ -17,8 +17,8 @@
         "announcement-bar-0": {
           "type": "announcement",
           "settings": {
-            "text": "Complimentary Shipping on all Domestic Orders",
-            "link": "shopify://collections/rose-thorn-collection"
+            "text": "Free domestic shipping. For Christmas, order custom work by Dec 11.",
+            "link": "shopify://collections/ready-to-ship"
           }
         }
       },

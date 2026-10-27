@@ -15,7 +15,7 @@
         "heading_7G6x64": {
           "type": "heading",
           "settings": {
-            "heading": "Reset a Diamond Ring",
+            "heading": "Reset a Diamond or Engagement Ring",
             "heading_size": "h1"
           }
         },
@@ -80,7 +80,7 @@
         "h2 {font-family: \"Nexa\", sans-serif !important; margin-bottom: 0.4rem;}",
         "h4 {font: 400 2.1rem / 25px \"GoudyOldStyle\", sans-serif !important; text-transform: none;}",
         "p,ul {margin-top: 0px;}",
-        "@media screen and (max-width: 749px) {{width: 90%; } h4 {font-size:1.9rem!important;line-height:calc(1 + 0.3 / max(1, var(--font-heading-scale)))!important;}}"
+        "@media screen and (max-width: 749px) {{width: 90%; } h4 {font-size: 1.9rem !important; line-height: calc(1 + 0.3 / max(1, var(--font-heading-scale))) !important; }}"
       ],
       "settings": {
         "padding_top": 28,
@@ -153,10 +153,9 @@
     },
     "redesign_faq_schema": {
       "type": "custom-liquid",
-      "disabled": true,
       "name": "Redesign FAQ schema",
       "settings": {
-        "custom_liquid": "<script type=\"application/ld+json\">{\"@context\": \"https://schema.org\", \"@type\": \"FAQPage\", \"mainEntity\": [{\"@type\": \"Question\", \"name\": \"How much does jewelry redesign cost?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Every redesign is custom, so the cost depends on the design, materials, and labor involved. Because you supply your own gems and gold, you often save significantly compared to buying new. After your free virtual consultation you'll receive a transparent quote before any work begins.\"}}, {\"@type\": \"Question\", \"name\": \"How does the jewelry redesign process work?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Five simple steps: a free virtual consultation, you send photos of your pieces, I create a custom design, I refine your gold and reset your stones, and you receive your finished heirloom. Everything can be done remotely.\"}}, {\"@type\": \"Question\", \"name\": \"Is it safe to send my jewelry to you?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Yes. Every piece is shipped insured and tracked, and your jewelry is documented at each step. Your security and peace of mind come first when handling sentimental and valuable items.\"}}, {\"@type\": \"Question\", \"name\": \"Can you reset my diamond or gemstones into a new setting?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Absolutely. Resetting diamonds and gemstones is one of the most popular redesigns. I can move your stones from a dated or damaged setting into an entirely new design that suits you today.\"}}, {\"@type\": \"Question\", \"name\": \"What can I redesign?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Engagement rings, wedding bands, inherited and heirloom jewelry, old or broken gold, and loose or set diamonds and gemstones. If it holds meaning, it can be reimagined.\"}}, {\"@type\": \"Question\", \"name\": \"Can I use my own gold?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Yes. If you have gold or platinum you no longer wear, I responsibly refine it and apply its value toward your new piece, preserving sentiment, reducing cost, and being kinder to the environment.\"}}]}</script>",
+        "custom_liquid": "<script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"FAQPage\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"What does resetting a ring actually mean?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Resetting means keeping your stones and replacing everything around them. Your diamond comes out of its current mounting and I design and build a new setting for it, a new ring, or something else entirely. The stone stays the same; the metal, shape, style and the way it sits on your hand all change.\"}},{\"@type\":\"Question\",\"name\":\"Can you reset my engagement ring?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes, it's the reset I do most. The diamond stays; a prong setting can become a low bezel, a thin worn band can become a substantial one, a single ring can become two or three that stack. Three recent engagement ring resets are shown on the page with before and after photos.\"}},{\"@type\":\"Question\",\"name\":\"Which diamond cuts can be reset?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"All of them. A princess cut needs a setting that protects its corners, a marquise needs its points guarded, and old mine or old European cuts deserve a setting that shows their faceting. Reshaping a diamond is recutting, which costs carat weight and is rarely worth it; I design the setting around the shape your stone already has.\"}},{\"@type\":\"Question\",\"name\":\"Will my stone be safe?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Removing a stone from an old setting takes patience; prongs get brittle over decades. I examine every stone once it's unset and tell you honestly what I find. Your jewelry is documented at every step and ships fully insured and tracked in both directions.\"}},{\"@type\":\"Question\",\"name\":\"How much does it cost to reset a diamond?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Resetting is one of the most affordable redesigns because your center stone is already yours. You're mainly paying for the new setting, the metal and the setting work, and you get a clear, itemized quote before any work begins. An engagement ring reset costs the same as any other reset of that size.\"}},{\"@type\":\"Question\",\"name\":\"Reset, redesign or resize: which do I need?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Resetting keeps your stones and builds a new setting around them. Redesigning is broader and may mean refining old gold, combining pieces or turning one kind of jewelry into another. Resizing keeps the ring exactly as it is and only changes the fit. Send a photo and I'll tell you which, including when the answer is to leave it as it is.\"}}]}</script>",
         "color_scheme": "",
         "padding_top": 0,
         "padding_bottom": 0
@@ -177,7 +176,7 @@
       "custom_css": [
         "p {font-family: \"GoudyOldStyle\", sans-serif !important; font-size: calc(var(--font-heading-scale) * 1.8rem); line-height: 2.2rem;}",
         "p a {color: #919191; font-family: \"GoudyOldStyle\", sans-serif !important; font-size: calc(var(--font-heading-scale) * 1.8rem); line-height: 2.2rem;}",
-        "@media screen and (max-width: 749px) {p,p a{font-size:calc(var(--font-heading-scale) * 1.6rem)!important;line-height:2.2rem!important;}}"
+        "@media screen and (max-width: 749px) {p, p a {font-size: calc(var(--font-heading-scale) * 1.6rem) !important; line-height: 2.2rem !important; }}"
       ],
       "settings": {
         "custom_liquid": "<div class=\"page-width page-width--narrow\"><p><strong>Wondering about pricing?</strong> <a href=\"/pages/jewelry-redesign-cost?project=reset-ready\">How much does jewelry redesign cost? </a></p><p><strong>Resetting into something new?</strong> <a href=\"/pages/turn-ring-into-necklace\">Turn your ring into a necklace</a> &middot; <a href=\"/pages/remake-wedding-band\">Remake your wedding band</a></p><p><strong>After a divorce?</strong> <a href=\"/pages/what-to-do-with-wedding-ring-after-divorce\">My honest guide to what your ring can become</a></p><p ><strong>Serving the Bay Area and beyond:</strong> <a href=\"/pages/jewelry-redesign-marin\">Marin</a> &middot; <a href=\"/pages/jewelry-redesign-san-francisco\">San Francisco</a> &middot;<a href=\"/pages/jewelry-redesign-palo-alto\">Palo Alto &amp; the Peninsula</a></p></div>",
@@ -204,7 +203,11 @@
         "header_text_color": "#ffffff",
         "padding_top": 36,
         "padding_bottom": 36,
-        "mobile_content_alignment": "left"
+        "mobile_content_alignment": "left",
+        "form_provider": "bloom_api",
+        "bloom_form_url": "",
+        "bloom_questionnaire_id": "kj49qxnw1dl12",
+        "bloom_height": 1200
       }
     }
   },
