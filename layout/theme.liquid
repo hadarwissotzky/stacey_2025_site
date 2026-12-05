@@ -2,6 +2,8 @@
 <!doctype html>
 <html class="no-js" lang="{{ request.locale.iso_code }}">
   <head>
+  {% comment %}Loads Shogun Analytics. Removing this will disrupt analytics data collection.{% endcomment %}
+  <script type="text/javascript" async src="https://na.shgcdn3.com/pixel-collector.js"></script>
     <meta charset="utf-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width,initial-scale=1">
@@ -19,7 +21,7 @@
 
     <title>
       {%- if template.name == 'index' -%}
-        {{ shop.name }} &ndash; Handcrafted &amp; Custom Fine Jewelry
+        {{ shop.name }} | Jewelry Redesign, San Francisco
       {%- else -%}
         {%- assign clean_title = page_title | strip_newlines -%}
         {%- unless template.name == 'product' -%}
@@ -58,6 +60,9 @@
       if meta_description == blank
         assign meta_description = shop.name
       endif
+      if current_page > 1 and meta_description != blank
+        assign meta_description = meta_description | append: ' (Page ' | append: current_page | append: ')'
+      endif
     -%}
     {%- if meta_description and meta_description != '' -%}
       <meta name="description" content="{{ meta_description | escape }}">
@@ -69,7 +74,6 @@
     {% render 'structured-data-breadcrumbs' %}
     {% render 'structured-data-itemlist' %}
     {% render 'structured-data-faq' %}
-    {% render 'structured-data-howto' %}
     {% render 'structured-data-person' %}
 
     {%- comment -%}
