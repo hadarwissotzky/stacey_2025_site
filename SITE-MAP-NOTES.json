@@ -100,6 +100,11 @@
     "owns": "second contact form",
     "note": ""
   },
+  "/blogs/before-after": {
+    "owns": "before/after post listing (no intent; /pages/before-after owns the gallery intent)",
+    "group": "blog",
+    "note": "noindex, follow by design (layout/theme.liquid, request.path match; set live before Jun 2026, Hadar confirmed keep 5 Dec 2026). Posts stay indexable"
+  },
   "/pages/thank-you": {
     "owns": "post-submission confirmation",
     "note": "noindex by design"
@@ -199,5 +204,17 @@
   "intent:resizing": {
     "owns": "/pages/ring-resizing-cost",
     "note": "Low intent, excluded from forecasts"
+  },
+  "/pages/jewelry-redesign-by-mail": {
+    "owner_of": "redesign by mail / remote redesign for clients anywhere in the US (logistics, shipping, trust)",
+    "note": "Created 4 Dec 2026 for the AI-assistant channel (national by-mail gap in baseline lorinczi.com-audit/ai-visibility/baseline-2026-12-04.md). Zero Google volume by design; heirloom page owns the emotional/service angle and links here from its 'I'm not near you' section. Template cloned from redesign-engagement-ring, FAQ section from commitment page."
+  },
+  "/pages/jewelry-redesign-east-bay": {
+    "owns": "jewelry redesign oakland / berkeley / east bay (incl. near-me in AI answers)",
+    "note": "LIVE 4 Dec 2026 17:25 PT (page id 199205585179). Stories: Sarah (Alameda, blue topaz necklace), Janet (Berkeley, emerald ring); first names only per Hadar. Photos to add later. Linked from SF, Marin, Palo Alto related_links. Re-test near-me Oakland/Berkeley late Dec 2026."
+  },
+  "/pages/jewelry-redesign-san-jose": {
+    "owns": "jewelry redesign san jose / south bay",
+    "note": "Created HIDDEN 4 Dec 2026 (page id 199205617947). Publish after East Bay is live and measured (Codex: one page at a time). Needs a South Bay client story; confirm whether Stacey travels there. East Bay template no longer links to it; add the link back to all regional templates when it publishes."
   }
 }
