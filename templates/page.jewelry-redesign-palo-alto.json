@@ -16,7 +16,8 @@
           "type": "heading",
           "settings": {
             "heading": "<strong>Jewelry Redesign in Palo Alto & the Peninsula</strong>",
-            "heading_size": "h1"
+            "heading_size": "h1",
+            "heading_tag_h1": true
           }
         },
         "text_C9CghG": {
@@ -80,11 +81,12 @@
         "h2 {font-family: \"Nexa\", sans-serif !important; margin-bottom: 0.4rem;}",
         "p,ul {margin-top: 0px;}",
         "h4 {font: 400 2.1rem / 25px \"GoudyOldStyle\" !important; text-transform: none;}",
-        "@media screen and (max-width: 749px) {h4 {font: 400 1.6rem / 25px \"GoudyOldStyle\" !important;}}"
+        "@media screen and (max-width: 749px) {h4 {font: 400 1.6rem / 25px \"GoudyOldStyle\" !important; }}"
       ],
       "settings": {
         "padding_top": 28,
-        "padding_bottom": 28
+        "padding_bottom": 28,
+        "title_is_h1": false
       }
     },
     "custom_liquid_U4fpLV": {
@@ -155,7 +157,7 @@
       "type": "custom-liquid",
       "name": "Redesign FAQ schema",
       "settings": {
-        "custom_liquid": "<script type=\"application/ld+json\">{\"@context\": \"https://schema.org\", \"@type\": \"FAQPage\", \"mainEntity\": [{\"@type\": \"Question\", \"name\": \"Where can I get my diamond reset in the Peninsula?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"I reset diamonds and gemstones for clients across the Peninsula, including Palo Alto, Menlo Park, Los Altos, Atherton, Burlingame, and Hillsborough. You can meet in person or send your stones fully insured and tracked.\"}}, {\"@type\": \"Question\", \"name\": \"Who does heirloom jewelry redesign in the Peninsula?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"I do, as a solo designer I personally handle every the Peninsula heirloom redesign from sketch to finished piece, with no factory or outsourcing.\"}}, {\"@type\": \"Question\", \"name\": \"How much does jewelry redesign cost in the Peninsula?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Every redesign is custom; because you supply your own gold and stones, it usually costs less than buying new. You receive a transparent quote after a free consultation.\"}}, {\"@type\": \"Question\", \"name\": \"Can I redesign my jewelry remotely from the Peninsula?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Yes. Consultation, design, approval, and delivery can all be done remotely with insured, tracked shipping.\"}}, {\"@type\": \"Question\", \"name\": \"Can you use my own gold and stones?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Yes. I responsibly refine gold you no longer wear and reset your own diamonds and gemstones into your new piece.\"}}]}</script>",
+        "custom_liquid": "<script type=\"application/ld+json\">{\"@context\": \"https://schema.org\", \"@type\": \"FAQPage\", \"mainEntity\": [{\"@type\": \"Question\", \"name\": \"Where can I get my diamond reset in the Peninsula?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"I reset diamonds and gemstones for clients across the Peninsula, including Palo Alto, Menlo Park, Los Altos, Atherton, Burlingame, and Hillsborough. You can meet in person or send your stones fully insured and tracked.\"}}, {\"@type\": \"Question\", \"name\": \"Where do we meet in person?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"In San Francisco. A lot of my Peninsula clients make the trip up to hand me their jewelry and talk it through face to face. If you'd rather not travel, we can do everything by video, and you can send your pieces by insured, tracked mail whenever you're ready.\"}}, {\"@type\": \"Question\", \"name\": \"Who does heirloom jewelry redesign in the Peninsula?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"I do, as a solo designer I personally handle every Peninsula heirloom redesign from sketch to finished piece, with no factory or outsourcing.\"}}, {\"@type\": \"Question\", \"name\": \"How much does jewelry redesign cost in the Peninsula?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Every redesign is custom; because you supply your own gold and stones, it usually costs less than buying new. You receive a transparent quote after a free consultation.\"}}, {\"@type\": \"Question\", \"name\": \"Can I redesign my jewelry remotely from the Peninsula?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Yes. Consultation, design, approval, and delivery can all be done remotely with insured, tracked shipping.\"}}, {\"@type\": \"Question\", \"name\": \"Can you use my own gold and stones?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Yes. I responsibly refine gold you no longer wear and reset your own diamonds and gemstones into your new piece.\"}}]}</script>",
         "color_scheme": "",
         "padding_top": 0,
         "padding_bottom": 0
@@ -165,16 +167,7 @@
       "type": "custom-liquid",
       "name": "Redesign service schema",
       "settings": {
-        "custom_liquid": "<script type=\"application/ld+json\">{\"@context\": \"https://schema.org\", \"@type\": \"Service\", \"name\": \"The Lorinczi Redesign Program\", \"serviceType\": \"Jewelry redesign, diamond resetting & heirloom restyling\", \"description\": \"Custom jewelry redesign using your own gems and gold, reset diamonds, repurpose old gold, and reimagine inherited pieces into modern heirlooms.\", \"provider\": {\"@type\": \"Organization\", \"name\": \"Lorinczi Jewelry\", \"url\": \"https://lorinczi.com\"}, \"areaServed\": {\"@type\": \"Country\", \"name\": \"United States\"}, \"url\": \"https://lorinczi.com/pages/jewelry-redesign\", \"offers\": {\"@type\": \"Offer\", \"url\": \"https://lorinczi.com/products/free-consultation\", \"price\": \"0\", \"priceCurrency\": \"USD\", \"description\": \"Free virtual jewelry redesign consultation\"}}</script>",
-        "color_scheme": "",
-        "padding_top": 0,
-        "padding_bottom": 0
-      }
-    },
-    "local_business_schema": {
-      "type": "custom-liquid",
-      "settings": {
-        "custom_liquid": "<script type=\"application/ld+json\">{\"@context\": \"https://schema.org\", \"@type\": \"JewelryStore\", \"name\": \"Lorinczi Jewelry\", \"description\": \"Jewelry redesign, diamond resetting and heirloom restyling serving the Peninsula and the San Francisco Bay Area.\", \"url\": \"https://www.lorinczi.com/pages/jewelry-redesign-palo-alto\", \"telephone\": \"+1-510-221-6212\", \"address\": {\"@type\": \"PostalAddress\", \"addressLocality\": \"San Francisco\", \"addressRegion\": \"CA\", \"addressCountry\": \"US\"}, \"areaServed\": [{\"@type\": \"City\", \"name\": \"Palo Alto\"}, {\"@type\": \"City\", \"name\": \"Menlo Park\"}, {\"@type\": \"City\", \"name\": \"Los Altos\"}, {\"@type\": \"City\", \"name\": \"Atherton\"}, {\"@type\": \"City\", \"name\": \"Burlingame\"}], \"sameAs\": [\"https://www.instagram.com/lorinczijewelry\", \"https://www.facebook.com/lorinczijewelry\", \"https://www.pinterest.com/lorinczijewelry\"]}</script>",
+        "custom_liquid": "<script type=\"application/ld+json\">{\"@context\": \"https://schema.org\", \"@type\": \"Service\", \"name\": \"The Lorinczi Redesign Program\", \"serviceType\": \"Jewelry redesign, diamond resetting & heirloom restyling\", \"description\": \"Custom jewelry redesign using your own gems and gold, reset diamonds, repurpose old gold, and reimagine inherited pieces into modern heirlooms.\", \"provider\": {\"@type\": \"Organization\", \"@id\": \"https://lorinczi.com/#business\", \"name\": \"Lorinczi Jewelry\", \"url\": \"https://lorinczi.com\"}, \"areaServed\": {\"@type\": \"City\", \"name\": \"Palo Alto\"}, \"url\": \"https://lorinczi.com/pages/jewelry-redesign-palo-alto\", \"offers\": {\"@type\": \"Offer\", \"url\": \"https://lorinczi.com/products/free-consultation\", \"price\": \"0\", \"priceCurrency\": \"USD\", \"description\": \"Free virtual jewelry redesign consultation\"}}</script>",
         "color_scheme": "",
         "padding_top": 0,
         "padding_bottom": 0
@@ -184,10 +177,10 @@
       "type": "custom-liquid",
       "custom_css": [
         "p {font-family: \"GoudyOldStyle\", sans-serif !important; font-size: calc(var(--font-heading-scale) * 1.8rem); line-height: 0.5em;}",
-        "@media screen and (max-width: 749px) {p,p a{font-size:calc(var(--font-heading-scale) * 1.6rem)!important;line-height:2.2rem!important;}}"
+        "@media screen and (max-width: 749px) {p, p a {font-size: calc(var(--font-heading-scale) * 1.6rem) !important; line-height: 2.2rem !important; }}"
       ],
       "settings": {
-        "custom_liquid": "<div class=\"page-width page-width--narrow\"><p><strong>Wondering about pricing?</strong> <a href=\"/pages/jewelry-redesign-cost\">How much does jewelry redesign cost? </a></p><p ><strong>Serving the Bay Area and beyond:</strong> <a href=\"/pages/jewelry-redesign-san-francisco\">San Francisco</a> &middot; <a href=\"/pages/jewelry-redesign-marin\">Marin</a> &middot; <a href=\"/pages/jewelry-redesign-palo-alto\">Palo Alto &amp; the Peninsula</a></p></div>",
+        "custom_liquid": "<div class=\"page-width page-width--narrow\"><p><strong>Wondering about pricing?</strong> <a href=\"/pages/jewelry-redesign-cost\">How much does jewelry redesign cost? </a></p><p ><strong>Serving the Bay Area and beyond:</strong> <a href=\"/pages/jewelry-redesign-san-francisco\">San Francisco</a> &middot; <a href=\"/pages/jewelry-redesign-east-bay\">East Bay</a> &middot; <a href=\"/pages/jewelry-redesign-marin\">Marin</a> &middot; <a href=\"/pages/jewelry-redesign-palo-alto\">Palo Alto &amp; the Peninsula</a> &middot; <a href=\"/pages/jewelry-redesign-by-mail\">By mail anywhere in the US</a></p></div>",
         "color_scheme": "",
         "padding_top": 28,
         "padding_bottom": 28
@@ -211,7 +204,11 @@
         "header_text_color": "#ffffff",
         "padding_top": 36,
         "padding_bottom": 36,
-        "mobile_content_alignment": "left"
+        "mobile_content_alignment": "left",
+        "form_provider": "bloom_api",
+        "bloom_form_url": "",
+        "bloom_questionnaire_id": "kj49qxnw1dl12",
+        "bloom_height": 1200
       }
     }
   },
@@ -223,7 +220,6 @@
     "image_with_text_qBVeG9",
     "redesign_faq_schema",
     "redesign_service_schema",
-    "local_business_schema",
     "related_links",
     "lorinczi_contact_form_Qc4PUF"
   ]
