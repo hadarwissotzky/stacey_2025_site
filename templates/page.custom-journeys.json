@@ -34,7 +34,8 @@
           "type": "heading",
           "settings": {
             "heading": "<strong>CUSTOM JEWELRY</strong>",
-            "heading_size": "h1"
+            "heading_size": "h1",
+            "heading_tag_h1": true
           }
         },
         "text_QF94RF": {
@@ -988,6 +989,16 @@
         "padding_top": 0,
         "padding_bottom": 36
       }
+    },
+    "custom_design_service_schema": {
+      "type": "custom-liquid",
+      "name": "Custom design service schema",
+      "settings": {
+        "custom_liquid": "<script type=\"application/ld+json\">{\"@context\": \"https://schema.org\", \"@type\": \"Service\", \"name\": \"Custom Jewelry Design\", \"serviceType\": \"Custom jewelry design and handmade fabrication\", \"description\": \"One-of-a-kind jewelry designed with you and handmade in my San Francisco studio: estimate and timeline, sketches and renderings, gemstone selection, wax carving and casting, stone setting and finishing. I can repurpose your own gems and gold.\", \"provider\": {\"@type\": \"Organization\", \"@id\": \"https://lorinczi.com/#business\", \"name\": \"Lorinczi Jewelry\", \"url\": \"https://lorinczi.com\"}, \"areaServed\": [{\"@type\": \"City\", \"name\": \"San Francisco\"}, {\"@type\": \"Country\", \"name\": \"United States\"}], \"url\": \"https://lorinczi.com/pages/custom-design-journey\", \"offers\": {\"@type\": \"Offer\", \"url\": \"https://lorinczi.com/products/free-consultation\", \"price\": \"0\", \"priceCurrency\": \"USD\", \"description\": \"Complimentary custom jewelry design consultation\"}}</script>",
+        "color_scheme": "",
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
     }
   },
   "order": [
@@ -1007,6 +1018,7 @@
     "lorinczi_contact_form_QdTKnW",
     "featured_collection_yB6zFN",
     "collapsible_content_rxr8FU",
-    "rich_text_HmEMgz"
+    "rich_text_HmEMgz",
+    "custom_design_service_schema"
   ]
 }
